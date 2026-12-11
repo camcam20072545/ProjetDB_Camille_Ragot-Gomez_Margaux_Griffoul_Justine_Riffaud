@@ -3,7 +3,7 @@
 Équipe : Camille Ragot-Gomez, Margaux Griffoul, Justine Riffaud <br> 
 Sujet : Sujet n°1 — CTF (Capture The Flag)<br> <br>
 
-<img width="2403" height="2017" alt="projet" src="https://github.com/user-attachments/assets/a5f6bc03-4c98-4689-9052-b08a8ccf092e" />
+<img width="2403" height="2017" alt="projet" src="https://github.com/user-attachments/assets/87cb0be9-90d1-451c-920c-f99ffaa06d73" />
 <br> <br>
 Justification des choix de modélisation :
 <br>
