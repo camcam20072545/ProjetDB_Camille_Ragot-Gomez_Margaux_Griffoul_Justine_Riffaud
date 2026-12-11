@@ -7,7 +7,7 @@ Sujet : Sujet n°1 — CTF (Capture The Flag)<br> <br>
 <br> <br>
 Justification des choix de modélisation :
 <br>
-- Diviser en deux partie : une partie joueur et une partie organisateur puisqu'ils ont pas tous les mêmes rôles et que chacun puisse etre vraiment consacré à ses rôles.
+- Diviser en deux parties : une partie joueur et une partie organisateur puisqu'ils ont pas tous les mêmes rôles et que chacun puisse etre vraiment consacré à ses rôles.
 <br>
 - Porter la disqualification dans l'association ‘participer’ (‘date discalification’, ‘motif disqualification’) plutôt que dans une entité séparée : placer ‘date disqualification’ et ‘motif disqualification’ directement dans l'association ‘participer’ (avec ‘date inscription’) permet d'associer la sanction directement à la participation d'une ‘équipe’ a un ‘événement’ donné, tout en conservant la trace de son inscription.
 <br>
