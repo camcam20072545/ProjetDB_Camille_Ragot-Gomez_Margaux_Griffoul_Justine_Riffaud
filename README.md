@@ -7,15 +7,22 @@ Sujet : Sujet n°1 — CTF (Capture The Flag)<br> <br>
 <br> <br>
 Justification des choix de modélisation :
 <br>
-- Diviser en deux parties : une partie joueur et une partie organisateur puisqu'ils ont pas tous les mêmes rôles et que chacun puisse etre vraiment consacré à ses rôles.
+- Utiliser deux entités distinctes Joueur et Organisateur plutôt qu'une seule entité Participant avec un attribut rôle permet de relier chaque rôle uniquement aux associations qui le concernent : seuls les joueurs appartiennent à une équipe et soumettent des flags, seuls les organisateurs créent des événements et conçoivent des épreuves. Cependant le problème est que le joueur et l'organisateur pourrait avoir la même adresse mail ou le même pseudo.
 <br>
-- Porter la disqualification dans l'association ‘participer’ (‘date discalification’, ‘motif disqualification’) plutôt que dans une entité séparée : placer ‘date disqualification’ et ‘motif disqualification’ directement dans l'association ‘participer’ (avec ‘date inscription’) permet d'associer la sanction directement à la participation d'une ‘équipe’ a un ‘événement’ donné, tout en conservant la trace de son inscription.
+- Utiliser une association appartenir portant date_adhesion plutôt que des attributs dans Joueur ou dans Equipe permet de conserver la date d'arrivée de chaque joueur dans son équipe.
 <br>
-- Modéliser ‘soumission’ comme une entité reliée à ‘joueur’ (‘soumettre’) et ‘épreuve’ (‘tenter’) plutôt qu'une simple association : utilisez une entité ‘soumission’ doté de son identifiant (‘id soumission’) et de ses attributs (‘date et heure’, ‘Flag proposé’, ‘résultat’) permet d'enregistrer plusieurs tentatives successives d'un joueur sur une épreuve et de garder l'historique complet des soumissions.
+-Placer date_disqualification et motif_disqualification dans l'association participer (avec date_inscription) plutôt que dans une entité séparée permet de rattacher la sanction directement à la participation d'une équipe à un événement donné. On ne peut ainsi disqualifier qu'une équipe qui est vraiment inscrite, tout en conservant la trace de son inscription. De plus, les deux attributs de disqualification sont facultatifs.
+<br>
+-Placer score et classement dans l'association participer plutôt que dans Equipe ou dans Evenement permet d'avoir une valeur par couple c'est à dire un le score d'une équipe sur un événement : une même équipe n'a pas le même score ni le même rang d'un événement à l'autre, et un événement accueille plusieurs équipes.
+<br>
+-Utiliser une entité Soumission avec son propre identifiant (id_soumission) plutôt qu'une association entre Joueur et Epreuve avec attributs permet d'enregistrer plusieurs tentatives successives d'un joueur sur une même épreuve : une association n'autoriserait qu'une seule occurrence par couple (joueur, épreuve) et ferait perdre l'historique. La soumission est reliée au joueur (soumettre) et à l'épreuve (tenter) et porte date_et_heure, flag_propose et resultat.
+<br>
+
+- 
 <br>
 - Utiliser une entité ‘domaine’ relié à ‘épreuve’ (‘posséder’) plutôt qu'un attribut texte dans ‘épreuve’ : représenter le domaine par une entité dédiée (‘nom domaine’) plutôt que par un simple champ dans ‘épreuve’ permet de centraliser les domaines de cybersécurité, d'éviter les doublons ou faute de frappe et de faciliter le regroupement des épreuves.
 <br>
-- Calculez le score et le classement plutôt que de les stocker dans le mcd : déduire le score d'une équipe sur un événement à partir des épreuves validées et du coût des indices débloqués (‘débloquer’, ‘cout’) plutôt que de stocker un score figé et vite toute redondance et tout risque d'incohérence lors d'une nouvelle soumission ou du déblocage d'un indice.
+-Utiliser une entité Indice reliée à Epreuve (avoir, cardinalité (1,1) côté Indice) et une association debloquer entre Equipe et Indice plutôt qu'un attribut dans Epreuve permet d'avoir de 0 à plusieurs indices par épreuve, et de conserver pour chaque équipe la date de déblocage (date_deblocage). L'association est de type (0,n)–(0,n) puisque un indice peut être débloqué par plusieurs équipes, et une équipe peut en débloquer plusieurs.
 <br> <br>
 Respect de la Troisième Forme Normale (3FN): <br>
 - 1FN : chaque entité possède un identifiant (souligné sur le schéma) et ces attributs sont atomiques.<br>
