@@ -17,8 +17,9 @@ Justification des choix de modélisation :
 <br>
 -Utiliser une entité Soumission avec son propre identifiant (id_soumission) plutôt qu'une association entre Joueur et Epreuve avec attributs permet d'enregistrer plusieurs tentatives successives d'un joueur sur une même épreuve : une association n'autoriserait qu'une seule occurrence par couple (joueur, épreuve) et ferait perdre l'historique. La soumission est reliée au joueur (soumettre) et à l'épreuve (tenter) et porte date_et_heure, flag_propose et resultat.
 <br>
-
-- 
+-Le mot de passe et le flag d'une épreuve ne sont jamais stockés en clair : on conserve leur empreinte hachée dans une chaîne de taille fixe.
+<br>
+- Utiliser un attribut capitaine dans Equipe plutôt qu'une association supplémentaire entre Joueur et Equipe permet de garder un modèle simple : une équipe a une seule valeur de capitaine, donc exactement un capitaine. Cependant, le MCD ne garantit pas que le capitaine est un joueur existant ni qu'il est membre de son équipe.
 <br>
 - Utiliser une entité ‘domaine’ relié à ‘épreuve’ (‘posséder’) plutôt qu'un attribut texte dans ‘épreuve’ : représenter le domaine par une entité dédiée (‘nom domaine’) plutôt que par un simple champ dans ‘épreuve’ permet de centraliser les domaines de cybersécurité, d'éviter les doublons ou faute de frappe et de faciliter le regroupement des épreuves.
 <br>
