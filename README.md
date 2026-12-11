@@ -1,6 +1,6 @@
-# ProjetDB_Camille_Ragot-Gomez_Margaux_Griffoul_Justine_Riffaud_Hugo_Prudhon
+# ProjetDB_Camille_Ragot-Gomez_Margaux_Griffoul_Justine_Riffaud
 
-Équipe : Camille Ragot-Gomez, Margaux Griffoul, Justine Riffaud, Hugo Prudhon <br> 
+Équipe : Camille Ragot-Gomez, Margaux Griffoul, Justine Riffaud <br> 
 Sujet : Sujet n°1 — CTF (Capture The Flag)<br> <br>
 
 <img width="2403" height="2017" alt="projet" src="https://github.com/user-attachments/assets/87cb0be9-90d1-451c-920c-f99ffaa06d73" />
