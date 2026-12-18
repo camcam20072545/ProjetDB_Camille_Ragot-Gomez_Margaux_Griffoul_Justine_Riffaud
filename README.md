@@ -35,15 +35,15 @@ Respect de la Troisième Forme Normale (3FN): <br>
 
 # Partie 2
 MLD : 
-Equipe = (nom_equipe VARCHAR (50), capitaine VARCHAR (50));
-Joueur = (pseudo VARCHAR (255), email VARCHAR (255), date_inscription DATE, mot_de_passe CHAR (255), pays VARCHAR (255));
-Organisateur = (pseudo VARCHAR (255), email VARCHAR (255), date_inscription DATE, pays VARCHAR (255), mot_de_passe CHAR (255));
-Domaine = (nom_domaine VARCHAR (255));
-Evenement = (nom_evenement VARCHAR (50), description TEXT, debut DATETIME, fin DATETIME, #pseudo);
-Epreuve = (titre VARCHAR (50), enonce TEXT, difficulte CHAR (50), points INT, flag TEXT, #nom_domaine, #pseudo, #nom_evenement);
-Soumission = (id_soumission INT, date_et_heure DATETIME, flag_propose VARCHAR (255), resultat BOOLEAN, #pseudo);
-Indice = (id_indice INT, texte VARCHAR (255), cout INT, #titre);
-appartenir = (#pseudo, date_adhésion DATE, #nom_equipe);
-participer = (#nom_equipe, #nom_evenement, date_inscription DATE, date_disqualification DATE, motif_disqualification VARCHAR (255), score INT, classement INT);
-debloquer = (#nom_equipe, #id_indice, date_deblocage DATE);
+Equipe = (nom_equipe VARCHAR (50), capitaine VARCHAR (50)); <br> 
+Joueur = (pseudo VARCHAR (255), email VARCHAR (255), date_inscription DATE, mot_de_passe CHAR (255), pays VARCHAR (255)); <br>
+Organisateur = (pseudo VARCHAR (255), email VARCHAR (255), date_inscription DATE, pays VARCHAR (255), mot_de_passe CHAR (255)); <br>
+Domaine = (nom_domaine VARCHAR (255)); <br>
+Evenement = (nom_evenement VARCHAR (50), description TEXT, debut DATETIME, fin DATETIME, #pseudo); <br>
+Epreuve = (titre VARCHAR (50), enonce TEXT, difficulte CHAR (50), points INT, flag TEXT, #nom_domaine, #pseudo, #nom_evenement); <br>
+Soumission = (id_soumission INT, date_et_heure DATETIME, flag_propose VARCHAR (255), resultat BOOLEAN, #pseudo); <br>
+Indice = (id_indice INT, texte VARCHAR (255), cout INT, #titre); <br>
+appartenir = (#pseudo, date_adhésion DATE, #nom_equipe); <br>
+participer = (#nom_equipe, #nom_evenement, date_inscription DATE, date_disqualification DATE, motif_disqualification VARCHAR (255), score INT, classement INT); <br>
+debloquer = (#nom_equipe, #id_indice, date_deblocage DATE); <br>
 
