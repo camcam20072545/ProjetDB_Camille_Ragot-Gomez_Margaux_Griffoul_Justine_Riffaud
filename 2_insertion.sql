@@ -1,5 +1,3 @@
--- use ctf;
-
 INSERT INTO Equipe (nom_equipe, capitaine) VALUES
 ('SecOps_Nova', 'alice_sec'),
 ('ByteBreakers', 'mehdi_pwn'),
