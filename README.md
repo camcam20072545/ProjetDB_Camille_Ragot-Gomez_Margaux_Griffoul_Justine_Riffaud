@@ -4,8 +4,7 @@
 Sujet : Sujet n°1 — CTF (Capture The Flag)<br> <br>
 
 
-<img width="2403" height="2017" alt="projet" src="https://github.com/user-attachments/assets/87cb0be9-90d1-451c-920c-f99ffaa06d73" /> <br>
-<img width="1350" height="1260" alt="mld" src="https://github.com/user-attachments/assets/a824a02b-0d33-4ebd-8cd8-408632d969f9" />
+<img width="2403" height="2017" alt="projet" src="https://github.com/user-attachments/assets/87cb0be9-90d1-451c-920c-f99ffaa06d73" /> 
 
 
 <br> <br>
@@ -32,4 +31,7 @@ Justification des choix de modélisation :
 Respect de la Troisième Forme Normale (3FN): <br>
 - 1FN : chaque entité possède un identifiant (souligné sur le schéma) et ces attributs sont atomiques.<br>
 - 2FN : les attributs non-clés dépendent de la clé de leur entité, et les attributs propres aux liens (‘date adhésion’, ‘date inscription’, ‘date disqualification’, ‘motif disqualification’, ‘date déblocage’) sont placés sur les associations correspondantes.<br>
-- 3FN :  les informations liées au domaine sont isolées dans ‘domaine’, les indices dans ‘indice’ et les soumissions dans ‘soumission’, sans stockage de données calculé comme le score ou le classement.
+- 3FN :  les informations liées au domaine sont isolées dans ‘domaine’, les indices dans ‘indice’ et les soumissions dans ‘soumission’, sans stockage de données calculé comme le score ou le classement. <br> <br>
+
+# Partie 2
+<img width="1350" height="1260" alt="mld" src="https://github.com/user-attachments/assets/a824a02b-0d33-4ebd-8cd8-408632d969f9" />
