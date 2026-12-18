@@ -34,4 +34,16 @@ Respect de la Troisième Forme Normale (3FN): <br>
 - 3FN :  les informations liées au domaine sont isolées dans ‘domaine’, les indices dans ‘indice’ et les soumissions dans ‘soumission’, sans stockage de données calculé comme le score ou le classement. <br> <br>
 
 # Partie 2
-<img width="1350" height="1260" alt="mld" src="https://github.com/user-attachments/assets/a824a02b-0d33-4ebd-8cd8-408632d969f9" />
+MLD : 
+Equipe = (nom_equipe VARCHAR (50), capitaine VARCHAR (50));
+Joueur = (pseudo VARCHAR (255), email VARCHAR (255), date_inscription DATE, mot_de_passe CHAR (255), pays VARCHAR (255));
+Organisateur = (pseudo VARCHAR (255), email VARCHAR (255), date_inscription DATE, pays VARCHAR (255), mot_de_passe CHAR (255));
+Domaine = (nom_domaine VARCHAR (255));
+Evenement = (nom_evenement VARCHAR (50), description TEXT, debut DATETIME, fin DATETIME, #pseudo);
+Epreuve = (titre VARCHAR (50), enonce TEXT, difficulte CHAR (50), points INT, flag TEXT, #nom_domaine, #pseudo, #nom_evenement);
+Soumission = (id_soumission INT, date_et_heure DATETIME, flag_propose VARCHAR (255), resultat BOOLEAN, #pseudo);
+Indice = (id_indice INT, texte VARCHAR (255), cout INT, #titre);
+appartenir = (#pseudo, date_adhésion DATE, #nom_equipe);
+participer = (#nom_equipe, #nom_evenement, date_inscription DATE, date_disqualification DATE, motif_disqualification VARCHAR (255), score INT, classement INT);
+debloquer = (#nom_equipe, #id_indice, date_deblocage DATE);
+
