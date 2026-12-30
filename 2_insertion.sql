@@ -1,5 +1,3 @@
--- use ctf;
-
 -- =====================================================================
 -- Script d'insertion : plateforme CTF (MySQL / MariaDB)
 -- Ordre : tables sans clé étrangère -> tables dépendantes
