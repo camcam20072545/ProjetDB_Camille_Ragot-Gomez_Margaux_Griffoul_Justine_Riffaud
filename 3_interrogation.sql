@@ -1,5 +1,3 @@
--- use ctf;
-
 -- R1. Données : les événements passés et leurs dates, du plus récent au plus ancien.
 -- Pourquoi : choisir les dates des prochains CTF dans le même calendrier.
 SELECT nom_evenement, debut, fin
